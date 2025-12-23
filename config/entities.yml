@@ -1,0 +1,22 @@
+methods:
+  - "RAG"
+  - "LoRA"
+  - "Transformer"
+  - "RLHF"
+  - "KV-cache"
+
+datasets:
+  - "SQuAD"
+  - "HotpotQA"
+  - "MMLU"
+
+metrics:
+  - "F1"
+  - "BLEU"
+  - "ROUGE"
+  - "Accuracy"
+
+tasks:
+  - "question answering"
+  - "retrieval"
+  - "summarization"

@@ -1,0 +1,9 @@
+numpy
+pymupdf
+sentence-transformers
+pinecone
+tqdm
+neo4j
+PyYAML
+
+
